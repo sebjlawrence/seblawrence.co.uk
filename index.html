@@ -477,7 +477,7 @@ dialog::backdrop{background:rgba(6,6,7,.78);backdrop-filter:blur(6px)}
   </article>
 
   <article class="feat rv" id="f-nfc">
-    <button class="media" type="button" data-open="nfc" aria-label="Open the NFC Seat Allocation case study"><img src="nfc/open.webp" alt="Seat unit: PN532 NFC reader wired to an ESP32 in its housing" loading="lazy"><span class="tag">P-02 · Jan – Jun 2026</span></button>
+    <button class="media" type="button" data-open="nfc" aria-label="Open the NFC Seat Allocation case study"><img src="nfc/render.webp" alt="Final render of the NFC seat unit: a white housing that clips over the edge of a desk, with a card slot at the front" loading="lazy" style="object-fit:contain;background:#fff;padding:6%"><span class="tag">P-02 · Jan – Jun 2026</span></button>
     <div>
       <p class="eyebrow">Embedded · Research · Technical lead</p>
       <h3>NFC Seat Allocation System</h3>
@@ -901,7 +901,7 @@ const SETS={
   bjrisk:{t:'P-03 Blackjack · risk',items:[['risk_of_ruin','Fig. 3.3 · Risk of ruin with the derived strategy, flat 1-unit bets'],['kelly_growth','Fig. 3.4 · Expected log-growth against bet size: negative for every bet, so Kelly says bet nothing']].map(([f,t])=>({src:`blackjack/${f}.webp`,t}))},
   gung:{t:'P-07 Railgun · figures',items:[['rails','Fig. 7.1 · Barebones proof of concept'],['capacitor','Fig. 7.2 · Capacitor power source']].map(([f,t])=>({src:`railgun/${f}.webp`,t}))}
 };
-const GAL=(()=>{const g={"mimir": [{"video": true, "src": "mimir/video/mimir_demo.mp4", "poster": "mimir/video/poster.webp", "t": "Fig. 1.0 \u00b7 Demo, 60 s: the build, then Mimir answering questions. Music: \"A Brief Intermission To Run the Robots\" by Mystery Mammal (CC BY 4.0)."}], "nfc": [{"src": "nfc/photo.webp", "t": "Fig. 2.1 \u00b7 Seat unit: PN532 reader wired to an ESP32"}], "blackjack": [], "regression": [], "brain": [], "applock": [], "railgun": []};const add=(k,s,light)=>{g[k]=g[k].concat(SETS[s].items.map(i=>Object.assign({},i,light?{light:1}:{})))};g.mimir=g.mimir.concat(SETS.mimirg.items.filter(i=>/(side|front|paint)\.webp$/.test(i.src)));add('nfc','nfcg');add('blackjack','bjrisk',1);add('regression','lrg',1);add('brain','brg');add('applock','alg');add('railgun','gung');return g})();
+const GAL=(()=>{const g={"mimir": [{"video": true, "src": "mimir/video/mimir_demo.mp4", "poster": "mimir/video/poster.webp", "t": "Fig. 1.0 \u00b7 Demo, 60 s: the build, then Mimir answering questions. Music: \"A Brief Intermission To Run the Robots\" by Mystery Mammal (CC BY 4.0)."}], "nfc": [{"src": "nfc/render.webp", "t": "Fig. 2.0 \u00b7 Final render of the seat unit: a housing that clips over the desk edge, with a slot for the student card"}, {"src": "nfc/photo.webp", "t": "Fig. 2.1 \u00b7 Seat unit: PN532 reader wired to an ESP32"}], "blackjack": [], "regression": [], "brain": [], "applock": [], "railgun": []};const add=(k,s,light)=>{g[k]=g[k].concat(SETS[s].items.map(i=>Object.assign({},i,light?{light:1}:{})))};g.mimir=g.mimir.concat(SETS.mimirg.items.filter(i=>/(side|front|paint)\.webp$/.test(i.src)));add('nfc','nfcg');add('blackjack','bjrisk',1);add('regression','lrg',1);add('brain','brg');add('applock','alg');add('railgun','gung');return g})();
 const ORDER=['mimir','nfc','blackjack','regression','brain','applock','railgun'];
 const CODE={mimir:'P-01',nfc:'P-02',blackjack:'P-03',regression:'P-04',brain:'P-05',applock:'P-06',railgun:'P-07'};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
